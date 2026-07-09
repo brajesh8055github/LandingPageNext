@@ -67,7 +67,6 @@ const data = [
 
 
   return (
-        // <section className="bg-[#F3F4F5] p-16">
         <section className="bg-[#F3F4F5] lg:px-16 lg:py-8 p-4">
 
 

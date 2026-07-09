@@ -1,6 +1,5 @@
 export default function Ready(){
     return(
-        // <section  className="py-12 lg:py-20 bg-[#F6F6FB]">
         <section  className=" p-4 lg:px-16 lg:py-8 bg-[#F6F6FB]">
 
         <div className="flex flex-col-reverse lg:flex-row  gap-12">

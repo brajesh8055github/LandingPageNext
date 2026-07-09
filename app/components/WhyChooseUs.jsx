@@ -33,16 +33,12 @@
 export default function WhyChooseUs(){
     return(
         <div className="bg-[#F3F4F5] p-4 lg:py-8 lg:px-16">
-            {/* <h2 className="text-center text-[#303030] text-[24px] font-medium pb-4">Why Are More Companies Moving From<br/>
-Zakeke to KR Customizer?</h2> */}
-{/* <h2 className="font-medium text-center pb-4 text-[28px] md:text-[30px] lg:text-[32px] leading-[42px] md:leading-[46px] text-[#303030]"> */}
 <h2 className="font-semibold text-center pb-4 text-[xx-large] leading-[42px] md:leading-[46px] text-[#303030]">
 
                     Why Are More Companies Moving From<br/>
 Zakeke to KR Customizer?</h2>
               <div className=" grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 gap-4">
                 {data.map((item,index)=>(
-                    //  <div key={index} className="bg-[#FFFFFF]  py-16 px-8 rounded-2xl shadow-lg">
                      <div key={index} className="bg-[#FFFFFF]  py-16 px-8 rounded-2xl ">
                         <img src={item.img}></img>
                         <h4 className="text-[#303030] font-bold my-2"> {item.title}</h4>

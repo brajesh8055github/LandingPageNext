@@ -63,29 +63,3 @@ premium editorial interface.</p>
         </section>
     )
 }
-
-
-
-
-// import {useEffect, useState} from "react"
-// export default function Home(){
-//     const[users, setUsers] = useState([])
-
-//     useEffect(()=>{
-//         function fetchUser(){
-//             const data = fetch('url')
-//             const result = data.json();
-//             setUsers(result);
-//         }
-//         fetchUser()
-//     },[])
-
-//     return(
-//         <div>
-//             {users.map((data)>(
-//                 <p>{data.name}</p>
-//             ))}
-//         </div>
-//     )
-
-// }
